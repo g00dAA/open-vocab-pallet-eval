@@ -1,0 +1,2444 @@
+{
+ "model": "yoloworld",
+ "prompts": [
+  "pallet",
+  "wooden pallet",
+  "euro pallet",
+  "stretch-wrapped pallet",
+  "pallet wrapped in plastic film",
+  "shrink-wrapped goods on a pallet"
+ ],
+ "ms_per_image_all_prompts": 34.6,
+ "ms_per_image_one_prompt": 34.6,
+ "device": "NVIDIA GeForce GTX 1660 Ti",
+ "images": {
+  "35776": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36040": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35518": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     0.0,
+     0.0,
+     677.5,
+     1080.0,
+     0.0273
+    ],
+    [
+     0.0,
+     3.3,
+     153.1,
+     490.4,
+     0.0108
+    ]
+   ]
+  },
+  "35616": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     848.8,
+     494.6,
+     57.1,
+     76.5,
+     0.0118
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [
+    [
+     205.3,
+     361.4,
+     324.8,
+     197.5,
+     0.0155
+    ]
+   ],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     205.4,
+     361.6,
+     324.3,
+     197.0,
+     0.0119
+    ]
+   ]
+  },
+  "35601": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     968.3,
+     345.6,
+     69.7,
+     99.5,
+     0.0175
+    ],
+    [
+     868.3,
+     361.0,
+     91.6,
+     75.6,
+     0.0168
+    ]
+   ]
+  },
+  "35448": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35461": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     604.8,
+     357.7,
+     205.5,
+     321.8,
+     0.0124
+    ]
+   ]
+  },
+  "35840": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35486": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35831": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     331.8,
+     303.4,
+     117.9,
+     158.1,
+     0.0116
+    ],
+    [
+     431.1,
+     333.4,
+     188.9,
+     194.7,
+     0.0104
+    ]
+   ]
+  },
+  "36052": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     237.5,
+     357.3,
+     260.6,
+     146.7,
+     0.0112
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35897": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     949.2,
+     561.0,
+     127.2,
+     83.8,
+     0.011
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35434": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35882": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     628.8,
+     474.8,
+     82.7,
+     46.1,
+     0.0312
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35515": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35592": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35528": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     1211.0,
+     666.9,
+     332.1,
+     77.4,
+     0.0208
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     485.4,
+     365.8,
+     277.5,
+     345.6,
+     0.0179
+    ]
+   ]
+  },
+  "35667": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     980.4,
+     33.6,
+     299.6,
+     663.3,
+     0.0229
+    ]
+   ]
+  },
+  "35347": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     1107.9,
+     508.1,
+     165.6,
+     114.3,
+     0.0103
+    ]
+   ]
+  },
+  "35896": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35671": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35886": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36047": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35804": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35514": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     2.1,
+     674.4,
+     93.6,
+     59.9,
+     0.013
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35427": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35449": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35737": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [
+    [
+     928.0,
+     76.4,
+     352.0,
+     285.3,
+     0.0162
+    ]
+   ],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35817": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36056": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     183.7,
+     0.0,
+     345.3,
+     485.7,
+     0.0121
+    ]
+   ]
+  },
+  "35354": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35451": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     1647.0,
+     759.6,
+     273.0,
+     126.8,
+     0.0232
+    ],
+    [
+     1808.0,
+     787.4,
+     112.0,
+     99.3,
+     0.0111
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35664": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     1021.8,
+     207.2,
+     201.9,
+     69.5,
+     0.0164
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35433": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     70.9,
+     325.0,
+     282.6,
+     385.6,
+     0.0233
+    ],
+    [
+     790.7,
+     389.2,
+     147.1,
+     280.8,
+     0.0153
+    ],
+    [
+     282.8,
+     289.8,
+     156.9,
+     57.1,
+     0.0104
+    ]
+   ]
+  },
+  "35476": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     0.0,
+     255.9,
+     155.6,
+     479.2,
+     0.0222
+    ],
+    [
+     81.4,
+     217.4,
+     200.4,
+     78.9,
+     0.0222
+    ],
+    [
+     723.9,
+     357.0,
+     180.2,
+     324.7,
+     0.0216
+    ],
+    [
+     232.7,
+     274.3,
+     468.3,
+     488.5,
+     0.0182
+    ]
+   ]
+  },
+  "35815": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     541.9,
+     224.8,
+     190.1,
+     199.1,
+     0.0231
+    ]
+   ]
+  },
+  "35662": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     408.6,
+     61.5,
+     785.2,
+     482.5,
+     0.0148
+    ]
+   ]
+  },
+  "35336": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35622": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36088": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     596.2,
+     425.9,
+     104.4,
+     63.8,
+     0.0121
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35947": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35684": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     1214.3,
+     610.4,
+     65.7,
+     67.2,
+     0.0122
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35376": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35939": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     275.5,
+     136.2,
+     351.8,
+     428.2,
+     0.0195
+    ]
+   ]
+  },
+  "35401": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35712": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35909": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35457": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35341": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     0.0,
+     760.8,
+     105.5,
+     108.6,
+     0.0188
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     259.1,
+     267.3,
+     556.2,
+     473.7,
+     0.017
+    ]
+   ]
+  },
+  "35499": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     0.0,
+     202.3,
+     789.8,
+     464.3,
+     0.0182
+    ]
+   ]
+  },
+  "35412": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36094": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [
+    [
+     0.0,
+     0.0,
+     578.6,
+     545.2,
+     0.0106
+    ]
+   ],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     0.0,
+     0.1,
+     578.2,
+     543.2,
+     0.0131
+    ]
+   ]
+  },
+  "35699": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35676": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36037": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36034": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35830": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35446": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35455": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     230.0,
+     373.9,
+     265.2,
+     306.8,
+     0.01
+    ]
+   ]
+  },
+  "36002": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35413": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35469": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35319": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35371": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     1077.6,
+     427.9,
+     133.9,
+     226.4,
+     0.013
+    ]
+   ]
+  },
+  "35315": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35642": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     1016.0,
+     526.5,
+     129.5,
+     72.9,
+     0.0118
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35648": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35447": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     773.1,
+     398.8,
+     503.8,
+     390.5,
+     0.0118
+    ],
+    [
+     1159.1,
+     354.9,
+     428.7,
+     373.1,
+     0.0118
+    ]
+   ]
+  },
+  "35489": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     1515.2,
+     162.9,
+     404.8,
+     607.6,
+     0.0142
+    ],
+    [
+     1161.4,
+     340.1,
+     533.4,
+     428.1,
+     0.0134
+    ]
+   ]
+  },
+  "35426": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     0.0,
+     797.8,
+     326.3,
+     282.2,
+     0.0256
+    ],
+    [
+     0.0,
+     852.9,
+     231.8,
+     174.7,
+     0.0137
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35835": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35443": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35378": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35424": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     395.4,
+     436.2,
+     185.2,
+     235.9,
+     0.0139
+    ],
+    [
+     905.1,
+     505.5,
+     136.9,
+     165.4,
+     0.012
+    ]
+   ]
+  },
+  "36072": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35493": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35335": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35833": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     789.6,
+     480.5,
+     118.3,
+     87.1,
+     0.0315
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     461.8,
+     240.4,
+     114.3,
+     135.5,
+     0.0265
+    ],
+    [
+     54.1,
+     129.7,
+     375.5,
+     316.4,
+     0.0118
+    ],
+    [
+     9.7,
+     336.8,
+     67.8,
+     47.7,
+     0.0114
+    ]
+   ]
+  },
+  "36015": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35423": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36084": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35953": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     665.4,
+     447.0,
+     83.7,
+     78.9,
+     0.1574
+    ],
+    [
+     665.9,
+     446.3,
+     72.8,
+     45.8,
+     0.0123
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35806": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35495": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     247.8,
+     14.6,
+     548.4,
+     849.5,
+     0.0391
+    ]
+   ]
+  },
+  "35603": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35491": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35826": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     781.1,
+     45.3,
+     498.9,
+     674.7,
+     0.0809
+    ]
+   ]
+  },
+  "35410": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35480": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35656": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35393": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35372": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     0.0,
+     142.3,
+     943.1,
+     557.0,
+     0.0137
+    ]
+   ]
+  },
+  "35687": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35793": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     0.0,
+     344.9,
+     140.2,
+     49.2,
+     0.0203
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35513": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35338": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36116": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35797": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     813.8,
+     217.3,
+     292.8,
+     358.6,
+     0.0111
+    ]
+   ]
+  },
+  "35445": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     1098.1,
+     175.5,
+     302.8,
+     562.1,
+     0.0105
+    ]
+   ]
+  },
+  "35661": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36126": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35344": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36078": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     543.6,
+     396.2,
+     185.0,
+     59.3,
+     0.0155
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     841.2,
+     55.3,
+     438.8,
+     664.7,
+     0.0142
+    ]
+   ]
+  },
+  "35425": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35388": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35479": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36000": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35406": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     292.1,
+     355.9,
+     226.7,
+     319.8,
+     0.0131
+    ]
+   ]
+  },
+  "35594": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35732": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35735": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35456": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35938": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35798": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36053": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35521": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35407": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35468": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35361": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35466": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35702": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     414.7,
+     471.2,
+     484.9,
+     159.6,
+     0.0336
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     894.9,
+     293.3,
+     170.5,
+     214.9,
+     0.0262
+    ],
+    [
+     1032.0,
+     287.8,
+     174.7,
+     267.3,
+     0.0137
+    ]
+   ]
+  },
+  "35439": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35314": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35736": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     1138.5,
+     434.3,
+     141.5,
+     67.1,
+     0.0155
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35649": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35780": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     289.5,
+     44.2,
+     285.9,
+     402.3,
+     0.0103
+    ]
+   ]
+  },
+  "36123": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35973": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35884": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [
+    [
+     315.5,
+     0.3,
+     929.5,
+     616.4,
+     0.0138
+    ]
+   ],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36011": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35906": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35799": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36128": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35498": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35838": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     852.9,
+     531.4,
+     265.5,
+     119.7,
+     0.0192
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35990": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35464": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35462": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36010": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [
+    [
+     29.6,
+     392.3,
+     222.8,
+     156.9,
+     0.0725
+    ]
+   ],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35385": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     1434.7,
+     324.3,
+     414.0,
+     453.7,
+     0.0172
+    ],
+    [
+     485.6,
+     411.0,
+     146.2,
+     248.9,
+     0.0163
+    ]
+   ]
+  },
+  "35777": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35912": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     805.0,
+     486.7,
+     59.4,
+     79.5,
+     0.0131
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     157.9,
+     314.1,
+     325.9,
+     240.5,
+     0.0122
+    ]
+   ]
+  },
+  "35342": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35458": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35964": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35638": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35905": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     770.1,
+     84.2,
+     321.7,
+     523.0,
+     0.0154
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     770.9,
+     83.7,
+     319.3,
+     522.9,
+     0.014
+    ]
+   ]
+  },
+  "35465": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     0.0,
+     285.5,
+     412.3,
+     524.2,
+     0.0206
+    ]
+   ]
+  },
+  "35386": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35431": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35895": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     851.8,
+     224.8,
+     411.4,
+     344.7,
+     0.0188
+    ]
+   ]
+  },
+  "35419": {
+   "pallet": [
+    [
+     1359.0,
+     462.9,
+     50.8,
+     183.7,
+     0.0141
+    ]
+   ],
+   "wooden pallet": [],
+   "euro pallet": [
+    [
+     1358.2,
+     461.9,
+     53.3,
+     185.5,
+     0.013
+    ]
+   ],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     1306.6,
+     415.0,
+     478.4,
+     266.0,
+     0.0339
+    ]
+   ]
+  },
+  "35403": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     0.0,
+     2.0,
+     681.8,
+     1078.0,
+     0.0144
+    ],
+    [
+     645.9,
+     157.0,
+     148.2,
+     643.4,
+     0.0129
+    ]
+   ]
+  },
+  "35375": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35463": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35511": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35720": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     196.4,
+     285.9,
+     46.5,
+     29.8,
+     0.0114
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     629.9,
+     246.3,
+     439.7,
+     309.1,
+     0.0114
+    ]
+   ]
+  },
+  "35948": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35318": {
+   "pallet": [
+    [
+     1786.5,
+     178.2,
+     133.5,
+     358.0,
+     0.0122
+    ]
+   ],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36106": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     818.4,
+     271.5,
+     241.5,
+     314.3,
+     0.0241
+    ]
+   ]
+  },
+  "35501": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35326": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35703": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     954.5,
+     521.1,
+     125.6,
+     67.8,
+     0.027
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35477": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35854": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     832.2,
+     499.2,
+     77.9,
+     91.4,
+     0.02
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     48.9,
+     297.6,
+     358.8,
+     254.4,
+     0.0149
+    ],
+    [
+     541.3,
+     30.4,
+     282.0,
+     490.9,
+     0.0124
+    ]
+   ]
+  },
+  "35775": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35738": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     954.0,
+     0.0,
+     326.0,
+     720.0,
+     0.0141
+    ]
+   ]
+  },
+  "35666": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35811": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35485": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36127": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36114": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35380": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35974": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35523": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     637.8,
+     469.0,
+     258.2,
+     265.0,
+     0.0134
+    ]
+   ]
+  },
+  "36025": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35925": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36132": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35432": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35705": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35490": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35471": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     1306.1,
+     387.0,
+     61.5,
+     260.3,
+     0.0136
+    ]
+   ]
+  },
+  "35414": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     61.4,
+     533.7,
+     166.1,
+     56.8,
+     0.0117
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35395": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     621.0,
+     415.2,
+     185.0,
+     247.6,
+     0.043
+    ]
+   ]
+  },
+  "36001": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [
+    [
+     483.9,
+     0.0,
+     766.5,
+     572.3,
+     0.0118
+    ]
+   ],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35921": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     467.4,
+     117.6,
+     247.6,
+     366.2,
+     0.0151
+    ]
+   ]
+  },
+  "36008": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     192.4,
+     71.2,
+     649.5,
+     423.9,
+     0.0202
+    ]
+   ]
+  },
+  "35382": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35875": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     836.9,
+     495.8,
+     128.5,
+     95.0,
+     0.0125
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35438": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35984": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35340": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35405": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35729": {
+   "pallet": [],
+   "wooden pallet": [
+    [
+     674.4,
+     454.2,
+     95.0,
+     46.3,
+     0.0115
+    ]
+   ],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35384": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": [
+    [
+     0.1,
+     615.4,
+     218.5,
+     191.8,
+     0.0153
+    ]
+   ]
+  },
+  "35637": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35509": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "36098": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35374": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  },
+  "35794": {
+   "pallet": [],
+   "wooden pallet": [],
+   "euro pallet": [],
+   "stretch-wrapped pallet": [],
+   "pallet wrapped in plastic film": [],
+   "shrink-wrapped goods on a pallet": []
+  }
+ }
+}

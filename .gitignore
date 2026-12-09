@@ -1,0 +1,14 @@
+# raw dataset (770 MB) - fetched by the README instructions
+data/raw/
+# eval images are re-extracted from the LOCO zip by src/03_build_eval.py
+data/eval/images/
+# scratch
+work/
+results/smoke/
+results/logs/
+.venv/
+__pycache__/
+*.pt
+*.tmp
+src/weights/
+*.ts
