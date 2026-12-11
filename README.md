@@ -229,3 +229,8 @@ a GPU. Run `python 04_detect.py MODEL 3` to smoke-test a model on 3 images.
 Images and boxes: [LOCO](https://github.com/tum-fml/loco) (CC0-1.0), TU Munich, Chair of Materials
 Handling, Material Flow, Logistics. Models: OWLv2 and Grounding DINO through Hugging Face
 `transformers`; YOLO-World and YOLOE through `ultralytics` (AGPL-3.0).
+
+## License
+
+The code and the tags in this repo are released under the [MIT License](LICENSE). The LOCO
+images and boxes are CC0. The models and libraries keep their own licences.
